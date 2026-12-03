@@ -1,6 +1,6 @@
 # Customer Segmentation and Loan Classification
 
-Assignment 1 for **IT734A Data Mining**. Two tasks in Python:
+A data mining project in Python with two parts:
 
 1. **Clustering**: segment 200 mall customers into groups for targeted marketing.
 2. **Classification**: predict whether a loan will be repaid (`PAIDOFF`) or sent to debt collection (`COLLECTION`).
@@ -13,8 +13,8 @@ Assignment 1 for **IT734A Data Mining**. Two tasks in Python:
 │   ├── mall_customers_dataset.csv
 │   └── loan_train.csv
 ├── notebooks/
-│   ├── DM26-Clustering-Mohammad-Khizar-Imran.ipynb
-│   └── DM26-Classification-Mohammad-Khizar-Imran.ipynb
+│   ├── DM25-Clustering-a26mohim.ipynb
+│   └── DM25-Classification-a26mohim.ipynb
 ├── requirements.txt
 └── README.md
 ```
